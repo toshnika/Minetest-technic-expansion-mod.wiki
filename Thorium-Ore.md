@@ -1,0 +1,1 @@
+Thorium ore is an ore generated slowly in granite, due to the presence of unusually high amount of decaying Uranium in granite. Every 200 seconds, each loaded granite block adjacent to at least one other granite block has a chance to become Thorium ore. Thorium ore requires a steel pickaxe or higher to mine, and drops a single thorium lump
