@@ -1,0 +1,1 @@
+Thorium ingots are smelted from thorium lumps. They are used to make thorium tools, blocks, and rods
