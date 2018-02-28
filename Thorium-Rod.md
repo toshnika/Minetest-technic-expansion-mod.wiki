@@ -1,0 +1,2 @@
+Thorium rods are a material, 6 are crafted from 2 thorium ingots above each other in the crafting grid.
+They are used in the recipe for the thorium sword, and also act as a fuel for fuel-fired furnaces, generators, etc.
