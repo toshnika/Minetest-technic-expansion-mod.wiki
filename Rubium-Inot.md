@@ -1,0 +1,1 @@
+Rubium ingots are materials for rubium tools and blocks. 1 is crafted from 2 wrought iron ingots and a red dye.
